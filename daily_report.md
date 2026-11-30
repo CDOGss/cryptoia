@@ -1,18 +1,18 @@
-# 🪙 CryptoIA — rapport du 2026-11-29
+# 🪙 CryptoIA — rapport du 2026-11-30
 
 ## Tableau de bord
-- **NAV** : 910.46 $ (-8.95 % depuis le départ)
+- **NAV** : 906.47 $ (-9.35 % depuis le départ)
 - **Cash** : 683.65 $ | **Frais cumulés** : 19.77 $
-- **Buy & hold BTC** : -4.81 % | **Buy & hold panier** : -7.22 %
-- **Verdict** : ❌ BTC en buy & hold fait mieux (-4.14 points d'écart)
-- **Tendance de fond** : baissière (BTC -16.2 % vs moyenne 200 j) — socle 0% / IA 100%
+- **Buy & hold BTC** : -6.89 % | **Buy & hold panier** : -8.26 %
+- **Verdict** : ❌ BTC en buy & hold fait mieux (-2.46 points d'écart)
+- **Tendance de fond** : baissière (BTC -17.9 % vs moyenne 200 j) — socle 0% / IA 100%
 - **Prochain rééquilibrage** : 2026-12-03 (hebdomadaire)
 
 ## Allocation actuelle
-- Chainlink (LINK) : 10.0 % (91.07 $)
-- Bitcoin (BTC) : 9.9 % (90.47 $)
-- XRP : 5.0 % (45.27 $)
-- Cash : 75.1 % (683.65 $)
+- Chainlink (LINK) : 9.9 % (89.78 $)
+- Bitcoin (BTC) : 9.8 % (88.49 $)
+- XRP : 4.9 % (44.55 $)
+- Cash : 75.4 % (683.65 $)
 
 *Aucun ordre aujourd'hui.*
 
