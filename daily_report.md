@@ -1,20 +1,21 @@
-# 🪙 CryptoIA — rapport du 2026-12-02
+# 🪙 CryptoIA — rapport du 2026-12-03
 
 ## Tableau de bord
-- **NAV** : 907.58 $ (-9.24 % depuis le départ)
-- **Cash** : 683.65 $ | **Frais cumulés** : 19.77 $
-- **Buy & hold BTC** : -4.94 % | **Buy & hold panier** : -6.61 %
-- **Verdict** : ❌ BTC en buy & hold fait mieux (-4.30 points d'écart)
-- **Tendance de fond** : baissière (BTC -16.0 % vs moyenne 200 j) — socle 0% / IA 100%
-- **Prochain rééquilibrage** : 2026-12-03 (hebdomadaire)
+- **NAV** : 889.24 $ (-11.08 % depuis le départ)
+- **Cash** : 889.24 $ | **Frais cumulés** : 19.98 $
+- **Buy & hold BTC** : -14.99 % | **Buy & hold panier** : -14.10 %
+- **Verdict** : ✅ l'IA bat BTC en buy & hold (+3.91 points d'écart)
+- **Tendance de fond** : baissière (BTC -24.7 % vs moyenne 200 j) — socle 0% / IA 100%
+- **Écart à la cible** : 12% (seuil 10%)
 
-## Allocation actuelle
-- Bitcoin (BTC) : 10.0 % (90.34 $)
-- Chainlink (LINK) : 9.7 % (88.30 $)
-- XRP : 5.0 % (45.29 $)
-- Cash : 75.3 % (683.65 $)
+## Décision de l'IA (sa part du portefeuille)
+- **Régime perçu** : risk_off
+- **Commentaire** : Le marché reste en tendance baissière marquée avec un Bitcoin à -24,7 % sous sa moyenne mobile 200 jours et un momentum unanimement négatif sur 24h, 7j et 30j pour l'ensemble des actifs. Dans ce contexte de forte pression vendeuse et d'incertitude à l'approche des prochaines échéances de la semaine, la préservation du capital prime sur la recherche de rebonds techniques. Le portefeuille est positionné à 100 % en cash en attendant des signaux tangibles de stabilisation.
 
-*Aucun ordre aujourd'hui.*
+## Ordres exécutés (rééquilibrage)
+- VENTE Chainlink (LINK) — 82.58 $ (frais 0.08 $)
+- VENTE Bitcoin (BTC) — 80.79 $ (frais 0.08 $)
+- VENTE XRP — 42.43 $ (frais 0.04 $)
 
 ---
 *Marche à blanc, aucun argent réel. Rien ici ne constitue un conseil d'investissement.*

@@ -1,18 +1,8 @@
 {
   "capital_initial": 1000.0,
-  "cash": 683.6487365836222,
-  "positions": {
-    "bitcoin": {
-      "parts": 0.0015072477629192243
-    },
-    "ripple": {
-      "parts": 47.80839916011013
-    },
-    "chainlink": {
-      "parts": 9.866441542724361
-    }
-  },
-  "frais_cumules": 19.7733,
+  "cash": 889.2409799441248,
+  "positions": {},
+  "frais_cumules": 19.9791,
   "benchmarks": {
     "buy_hold_btc": {
       "parts": {
@@ -35,21 +25,17 @@
     }
   },
   "derniere_decision": {
-    "allocations": {
-      "bitcoin": 0.1,
-      "chainlink": 0.1,
-      "ripple": 0.05
-    },
-    "cash": 0.75,
+    "allocations": {},
+    "cash": 1.0,
     "regime": "risk_off",
-    "commentaire": "Tendance de fond baissière confirmée avec un Bitcoin à -15,9 % sous sa MM200, des sorties record sur les ETF et un momentum 30 jours fortement négatif sur tout le panier. Je conserve 75 % en cash pour protéger le capital et limite l'exposition à 25 % sur les trois actifs présentant la meilleure résilience relative à 7 et 30 jours (LINK, seul positif sur 7j, BTC comme socle et XRP en complément tactique)."
+    "commentaire": "Le marché reste en tendance baissière marquée avec un Bitcoin à -24,7 % sous sa moyenne mobile 200 jours et un momentum unanimement négatif sur 24h, 7j et 30j pour l'ensemble des actifs. Dans ce contexte de forte pression vendeuse et d'incertitude à l'approche des prochaines échéances de la semaine, la préservation du capital prime sur la recherche de rebonds techniques. Le portefeuille est positionné à 100 % en cash en attendant des signaux tangibles de stabilisation."
   },
   "tendance_haussiere": false,
   "tendance": {
     "haussiere": false,
-    "mm200": 71321.34,
-    "ecart_pct": -15.96
+    "mm200": 71196.93,
+    "ecart_pct": -24.71
   },
-  "dernier_reequilibrage": "2026-11-26",
+  "dernier_reequilibrage": "2026-12-03",
   "regles": "socle-v1"
 }
