@@ -1020,5 +1020,12 @@
     "perf_totale_pct": -11.08,
     "perf_btc_pct": -24.34,
     "perf_panier_pct": -22.89
+  },
+  {
+    "date": "2026-12-15",
+    "nav": 889.24,
+    "perf_totale_pct": -11.08,
+    "perf_btc_pct": -29.09,
+    "perf_panier_pct": -26.63
   }
 ]
