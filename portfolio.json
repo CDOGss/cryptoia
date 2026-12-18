@@ -25,17 +25,20 @@
     }
   },
   "derniere_decision": {
-    "allocations": {},
-    "cash": 1.0,
+    "allocations": {
+      "chainlink": 0.1,
+      "avalanche-2": 0.05
+    },
+    "cash": 0.85,
     "regime": "risk_off",
-    "commentaire": "Le marché reste en tendance baissière marquée avec un Bitcoin à -24,7 % sous sa moyenne mobile 200 jours et un momentum unanimement négatif sur 24h, 7j et 30j pour l'ensemble des actifs. Dans ce contexte de forte pression vendeuse et d'incertitude à l'approche des prochaines échéances de la semaine, la préservation du capital prime sur la recherche de rebonds techniques. Le portefeuille est positionné à 100 % en cash en attendant des signaux tangibles de stabilisation."
+    "commentaire": "Avec un Bitcoin à -35,2 % sous sa MM200, des sorties massives sur les ETF et des vents contraires macroéconomiques, la préservation du capital impose de conserver 85 % en cash. Une exposition tactique de 15 % est limitée aux deux leaders de force relative sur 7j et 30j, Chainlink (+6,3 % sur 7j, soutenu par ses annonces institutionnelles avec le NYSE) et Avalanche (+3,4 % sur 7j). Le reste de l'univers, dont BTC et SOL en nette faiblesse sur tous les horizons, est écarté en attendant une stabilisation du marché."
   },
   "tendance_haussiere": false,
   "tendance": {
     "haussiere": false,
-    "mm200": 69139.08,
-    "ecart_pct": -33.5
+    "mm200": 69000.25,
+    "ecart_pct": -35.21
   },
-  "dernier_reequilibrage": "2026-12-11",
+  "dernier_reequilibrage": "2026-12-18",
   "regles": "socle-v1"
 }
