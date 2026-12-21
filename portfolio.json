@@ -36,8 +36,8 @@
   "tendance_haussiere": false,
   "tendance": {
     "haussiere": false,
-    "mm200": 68818.91,
-    "ecart_pct": -32.5
+    "mm200": 68724.39,
+    "ecart_pct": -34.59
   },
   "dernier_reequilibrage": "2026-12-18",
   "regles": "socle-v1"
