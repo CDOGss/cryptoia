@@ -1,8 +1,18 @@
 {
   "capital_initial": 1000.0,
-  "cash": 889.2409799441248,
-  "positions": {},
-  "frais_cumules": 19.9791,
+  "cash": 622.4686859608873,
+  "positions": {
+    "solana": {
+      "parts": 0.7283959814399645
+    },
+    "bitcoin": {
+      "parts": 0.0021608263809077244
+    },
+    "ethereum": {
+      "parts": 0.07353951952403127
+    }
+  },
+  "frais_cumules": 20.2459,
   "benchmarks": {
     "buy_hold_btc": {
       "parts": {
@@ -26,19 +36,20 @@
   },
   "derniere_decision": {
     "allocations": {
-      "chainlink": 0.1,
-      "avalanche-2": 0.05
+      "ethereum": 0.13,
+      "bitcoin": 0.12,
+      "solana": 0.05
     },
-    "cash": 0.85,
+    "cash": 0.7,
     "regime": "risk_off",
-    "commentaire": "Avec un Bitcoin à -35,2 % sous sa MM200, des sorties massives sur les ETF et des vents contraires macroéconomiques, la préservation du capital impose de conserver 85 % en cash. Une exposition tactique de 15 % est limitée aux deux leaders de force relative sur 7j et 30j, Chainlink (+6,3 % sur 7j, soutenu par ses annonces institutionnelles avec le NYSE) et Avalanche (+3,4 % sur 7j). Le reste de l'univers, dont BTC et SOL en nette faiblesse sur tous les horizons, est écarté en attendant une stabilisation du marché."
+    "commentaire": "Tendance de fond toujours baissière avec un BTC à -27,9 % sous sa MM200 et des performances à 30 jours négatives sur tout l'univers. Le rebond hebdomadaire s'essouffle déjà sur 24h dans un contexte de volumes réduits de fin d'année et de sorties persistantes sur les ETF. Je maintiens donc 70 % en cash par prudence et limite l'exposition tactique à 30 % sur les leaders liquides du momentum (ETH, BTC, SOL)."
   },
   "tendance_haussiere": false,
   "tendance": {
     "haussiere": false,
-    "mm200": 68521.38,
-    "ecart_pct": -27.78
+    "mm200": 68451.68,
+    "ecart_pct": -27.93
   },
-  "dernier_reequilibrage": "2026-12-18",
+  "dernier_reequilibrage": "2026-12-25",
   "regles": "socle-v1"
 }
