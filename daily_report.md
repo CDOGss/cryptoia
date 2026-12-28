@@ -1,18 +1,18 @@
-# 🪙 CryptoIA — rapport du 2026-12-27
+# 🪙 CryptoIA — rapport du 2026-12-28
 
 ## Tableau de bord
-- **NAV** : 891.32 $ (-10.87 % depuis le départ)
+- **NAV** : 883.33 $ (-11.67 % depuis le départ)
 - **Cash** : 622.47 $ | **Frais cumulés** : 20.25 $
-- **Buy & hold BTC** : -21.01 % | **Buy & hold panier** : -20.14 %
-- **Verdict** : ✅ l'IA bat BTC en buy & hold (+10.14 points d'écart)
-- **Tendance de fond** : baissière (BTC -27.1 % vs moyenne 200 j) — socle 0% / IA 100%
+- **Buy & hold BTC** : -23.21 % | **Buy & hold panier** : -22.99 %
+- **Verdict** : ✅ l'IA bat BTC en buy & hold (+11.54 points d'écart)
+- **Tendance de fond** : baissière (BTC -29.1 % vs moyenne 200 j) — socle 0% / IA 100%
 - **Prochain rééquilibrage** : 2027-01-01 (hebdomadaire)
 
 ## Allocation actuelle
-- Ethereum (ETH) : 13.1 % (117.17 $)
-- Bitcoin (BTC) : 12.1 % (107.62 $)
-- Solana (SOL) : 4.9 % (44.07 $)
-- Cash : 69.8 % (622.47 $)
+- Ethereum (ETH) : 12.8 % (113.25 $)
+- Bitcoin (BTC) : 11.8 % (104.62 $)
+- Solana (SOL) : 4.9 % (42.99 $)
+- Cash : 70.5 % (622.47 $)
 
 *Aucun ordre aujourd'hui.*
 
