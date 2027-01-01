@@ -36,20 +36,19 @@
   },
   "derniere_decision": {
     "allocations": {
-      "ethereum": 0.13,
-      "bitcoin": 0.12,
-      "solana": 0.05
+      "bitcoin": 0.1,
+      "ethereum": 0.15
     },
-    "cash": 0.7,
+    "cash": 0.75,
     "regime": "risk_off",
-    "commentaire": "Tendance de fond toujours baissière avec un BTC à -27,9 % sous sa MM200 et des performances à 30 jours négatives sur tout l'univers. Le rebond hebdomadaire s'essouffle déjà sur 24h dans un contexte de volumes réduits de fin d'année et de sorties persistantes sur les ETF. Je maintiens donc 70 % en cash par prudence et limite l'exposition tactique à 30 % sur les leaders liquides du momentum (ETH, BTC, SOL)."
+    "commentaire": "La tendance de fond reste nettement baissière avec un Bitcoin à -27,7 % sous sa MM200 et un momentum à 30 jours négatif sur l'ensemble du panier, justifiant une allocation défensive à 75 % en cash. Seul Ethereum se distingue par un momentum positif sur 7 jours (+2,4 %) et une forte résilience sur 30 jours (-3,3 %), ce qui motive une pondération modérée de 15 %. Nous conservons enfin 10 % sur Bitcoin pour sa relative stabilisation hebdomadaire (-0,8 %) tout en évitant les altcoins plus fragiles malgré leur rebond sur 24 heures."
   },
   "tendance_haussiere": false,
   "tendance": {
     "haussiere": false,
-    "mm200": 68027.33,
-    "ecart_pct": -27.36
+    "mm200": 67940.84,
+    "ecart_pct": -27.74
   },
-  "dernier_reequilibrage": "2026-12-25",
+  "dernier_reequilibrage": "2027-01-01",
   "regles": "socle-v1"
 }
